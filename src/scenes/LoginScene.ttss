@@ -1,0 +1,239 @@
+/* login.ttss */
+.container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%);
+  overflow: hidden;
+}
+
+/* 背景装饰 */
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hexagon-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 30px 26px, rgba(255,255,255,0.05) 1px, transparent 1px),
+    radial-gradient(circle at 60px 52px, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 60px 52px;
+}
+
+/* 版本号 */
+.version {
+  position: absolute;
+  top: 20rpx;
+  left: 20rpx;
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Arial', sans-serif;
+}
+
+/* 标题 */
+.title-container {
+  margin-top: 120rpx;
+  text-align: center;
+}
+
+.title {
+  font-size: 96rpx;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-shadow: 
+    0 0 10rpx #FF0000,
+    0 0 20rpx #FF0000,
+    0 0 30rpx #FF0000;
+  font-family: 'Arial Black', sans-serif;
+}
+
+/* 球员图片区域 */
+.player-area {
+  margin-top: 40rpx;
+  width: 90%;
+  height: 400rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20rpx;
+  border: 2rpx solid rgba(255, 255, 255, 0.2);
+}
+
+.placeholder-text {
+  font-size: 32rpx;
+  color: rgba(255, 255, 255, 0.3);
+  font-family: 'Arial', sans-serif;
+}
+
+/* 年龄提示 */
+.age-warning {
+  position: absolute;
+  top: 200rpx;
+  right: 20rpx;
+  width: 120rpx;
+  height: 160rpx;
+  background: #FFA500;
+  border-radius: 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.3);
+}
+
+.age-text {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #FFFFFF;
+  font-family: 'Arial Black', sans-serif;
+}
+
+.age-label {
+  font-size: 20rpx;
+  color: #FFFFFF;
+  margin-top: 8rpx;
+  font-family: 'Arial', sans-serif;
+}
+
+/* 服务器信息卡片 */
+.server-card {
+  position: absolute;
+  bottom: 300rpx;
+  left: 30rpx;
+  right: 30rpx;
+  height: 140rpx;
+  background: rgba(0, 0, 0, 0.7);
+  border: 4rpx solid #00FFFF;
+  border-radius: 16rpx;
+  display: flex;
+  align-items: center;
+  padding: 0 30rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.4);
+}
+
+.status-dot {
+  width: 16rpx;
+  height: 16rpx;
+  background: #FF0000;
+  border-radius: 50%;
+  margin-right: 20rpx;
+}
+
+.server-label {
+  font-size: 32rpx;
+  color: #FFFFFF;
+  margin-right: 40rpx;
+  font-family: 'Arial', sans-serif;
+}
+
+.server-name {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #FFFFFF;
+  font-family: 'Arial Black', sans-serif;
+}
+
+/* 按钮区域 */
+.button-area {
+  position: absolute;
+  bottom: 200rpx;
+  display: flex;
+  gap: 40rpx;
+  align-items: center;
+}
+
+.btn-secondary {
+  width: 280rpx;
+  height: 100rpx;
+  background: linear-gradient(135deg, #666666, #999999);
+  border: none;
+  border-radius: 12rpx;
+  color: #FFFFFF;
+  font-size: 36rpx;
+  font-weight: bold;
+  box-shadow: 0 6rpx 18rpx rgba(0, 0, 0, 0.3);
+  font-family: 'Arial', sans-serif;
+}
+
+.btn-secondary:active {
+  transform: scale(0.95);
+  box-shadow: 0 3rpx 9rpx rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary {
+  width: 480rpx;
+  height: 120rpx;
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  border: none;
+  border-radius: 16rpx;
+  color: #000000;
+  font-size: 44rpx;
+  font-weight: bold;
+  box-shadow: 0 8rpx 24rpx rgba(255, 215, 0, 0.4);
+  font-family: 'Arial Black', sans-serif;
+}
+
+.btn-primary:active {
+  transform: scale(0.95);
+  box-shadow: 0 4rpx 12rpx rgba(255, 215, 0, 0.4);
+}
+
+/* 右上角按钮组 */
+.top-buttons {
+  position: absolute;
+  top: 100rpx;
+  right: 20rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.btn-icon {
+  width: 100rpx;
+  height: 100rpx;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2rpx solid rgba(255, 255, 255, 0.3);
+  border-radius: 12rpx;
+  color: #FFFFFF;
+  font-size: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.3);
+}
+
+.btn-icon:active {
+  transform: scale(0.9);
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* 版权信息 */
+.copyright {
+  position: absolute;
+  bottom: 20rpx;
+  left: 20rpx;
+  right: 20rpx;
+  text-align: center;
+}
+
+.copyright-text {
+  display: block;
+  font-size: 20rpx;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 4rpx;
+  font-family: 'Arial', sans-serif;
+  line-height: 1.4;
+}

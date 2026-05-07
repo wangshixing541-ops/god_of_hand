@@ -1,0 +1,9 @@
+
+ojavascript:S1128"&Remove this unused import of 'EVENTS'.(¬òÇò8Ëâ•Šà3J$943e981f-a66c-4ca2-9134-e78d56798437
+fjavascript:S1481”"=Remove the declaration of the unused 'SCREEN_WIDTH' variable.(ô®Ù˜ýÿÿÿÿ8ˆØ–Šà3
+cjavascript:S1854”":Remove this useless assignment to variable "SCREEN_WIDTH".(ô®Ù˜ýÿÿÿÿ8‹Ø–Šà3
+gjavascript:S1481•">Remove the declaration of the unused 'SCREEN_HEIGHT' variable.(ÄýŽ«ÿÿÿÿÿ8ŒØ–Šà3
+djavascript:S1854•";Remove this useless assignment to variable "SCREEN_HEIGHT".(ÄýŽ«ÿÿÿÿÿ8ŒØ–Šà3
+?javascript:S3626Ä"Remove this redundant jump.(ûÁÝ…8ŽØ–Šà3
+¥javascript:S6582ï"[Prefer using an optional chain expression instead, as it's more concise and easier to read.(¡˜•Î8®µ€Šà3J$61595cc4-204b-48a4-bb2a-5cd3bb341ace
+‰javascript:S6660ö"?'If' statement should not be the only statement in 'else' block(ì¤†ð8¯µ€Šà3J$a316b894-ae3f-4348-b5fb-a20dc8454406

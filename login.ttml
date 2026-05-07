@@ -1,0 +1,55 @@
+<!--login.ttml-->
+<view class="container">
+  <!-- 背景渐变 -->
+  <view class="background">
+    <view class="hexagon-pattern"></view>
+  </view>
+
+  <!-- 版本号 -->
+  <text class="version">当前版本:13843(B0.1.9)/13819</text>
+
+  <!-- 游戏标题 -->
+  <view class="title-container">
+    <text class="title">足球高高手</text>
+  </view>
+
+  <!-- 球员图片区域 -->
+  <view class="player-area">
+    <text class="placeholder-text">[球员图片区域]</text>
+  </view>
+
+  <!-- 年龄提示 -->
+  <view class="age-warning">
+    <text class="age-text">16+</text>
+    <text class="age-label">适龄提示</text>
+  </view>
+
+  <!-- 服务器信息卡片 -->
+  <view class="server-card">
+    <view class="status-dot"></view>
+    <text class="server-label">当前服务器</text>
+    <text class="server-name">{{currentServer.name}}</text>
+  </view>
+
+  <!-- 按钮区域 -->
+  <view class="button-area">
+    <button class="btn-secondary" bindtap="onSelectServer">选服</button>
+    <button class="btn-primary" bindtap="onStartGame">开始比赛</button>
+  </view>
+
+  <!-- 右上角按钮组 -->
+  <view class="top-buttons">
+    <button class="btn-icon" bindtap="showAnnouncement">📢</button>
+    <button class="btn-icon" bindtap="toggleSound">{{soundEnabled ? '🔊' : '🔇'}}</button>
+    <button class="btn-icon" bindtap="showSettings">⚙️</button>
+  </view>
+
+  <!-- 版权信息 -->
+  <view class="copyright">
+    <text class="copyright-text">《健康公告内容》</text>
+    <text class="copyright-text">抵制不良游戏,拒绝盗版游戏。注意自我保护,谨防受骗上当。</text>
+    <text class="copyright-text">适度游戏益脑,沉迷游戏伤身。合理安排时间,享受健康生活。</text>
+    <text class="copyright-text">著作权：北京易网科技有限公司</text>
+    <text class="copyright-text">登记号：2019SR0199223</text>
+  </view>
+</view>
